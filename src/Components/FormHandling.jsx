@@ -4,7 +4,7 @@ const FormHandling = () => {
     const [name, setName] = useState("");
   return (
     <>
-    <div style={{ padding: "20px" }}>
+    <div>
       <h2>Enter Your Name</h2>
 
       <input type="text" placeholder="Type your name" value={name}

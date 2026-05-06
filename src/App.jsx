@@ -16,13 +16,13 @@ const App = () => {
     <>
     <BrowserRouter>
 
-      <nav style={{ padding: "10px" }}>
+      <nav>
 
-        <Link to="/" style={{ marginRight: "10px" }}>
+        <Link to="/">
           Home
         </Link>
 
-        <Link to="/about" style={{ marginRight: "10px" }}>
+        <Link to="/about">
           About
         </Link>
 
